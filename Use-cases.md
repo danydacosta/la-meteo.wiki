@@ -43,7 +43,7 @@
 |          Scénario nominal: | 1. L'utilisateur clique sur un lieu sur la google map.                |
 |                            | 2. Le système récupère les coordonnées du lieu.
 |                            | 3. Le système envoie une requête à l'API de météo et affiche le résultat dans une tooltip.                |
-| Scénario(s) alternatif(s): | Aucun.                        |
+| Scénario(s) alternatif(s): | 2.1 Pas d'informations sur le lieu cliqué.                        |
 |                    Statut: | OK                                                                                      |
 |                    Auteur: | Dany Oliveira da Costa                                                                           |
 |               Date/Version | 25.09.2017                                                                                       |
