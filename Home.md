@@ -1,3 +1,3 @@
 - [Planning](https://framacalc.org/weather-station_planning.html) (french)
 - [Use cases diagram](https://#) (french)
-- [Use cases](https://#) (french)
+- [Use cases](https://github.com/danydacosta/la-meteo/wiki/Use-cases) (french)
