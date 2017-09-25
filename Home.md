@@ -1,0 +1,1 @@
+- [Planning](https://framacalc.org/weather-station_planning.html) (french)
