@@ -3,7 +3,7 @@
 |                        ID: | 1                                                                                                |
 |---------------------------:|--------------------------------------------------------------------------------------------------|
 |                     Titre: | Affiche informations (hover)                                                                                      |
-|               Description: | L'utilisateur affiche les informations de la ville de Neuchâtel en passant la souris sur l'icon. |
+|               Description: | L'utilisateur affiche les informations de la ville correspondant à sa localisation en passant la souris sur l'icon. |
 |          Acteur principal: | L’utilisateur                                                                                    |
 |             Préconditions: | Aucune                                                                                           |
 |             Postconditions | Une infobulle contenant les informations s'affiche                                                                    |
@@ -22,9 +22,9 @@
 |               Description: | L'utilisateur clique sur le lien météo. |
 |          Acteur principal: | L’utilisateur                                                                                    |
 |             Préconditions: | Aucune                                                                                           |
-|             Postconditions | La page avec la google map centrée sur Neuchâtel ainsi que la tooltip contenant la météo s'affiche.                                                                    |
+|             Postconditions | La page avec la google map centrée sur sa localisation ainsi que la tooltip contenant la météo s'affiche.                                                                    |
 |          Scénario nominal: | 1. L’utilisateur clique sur le lien météo.                |
-|                            | 2. La page avec la google map s'affiche centrée sur Neuchâtel.                                                         |
+|                            | 2. La page avec la google map s'affiche centrée sur sa localisation.                                                         |
 |          Scénario nominal: | 3. Le système envoie une requête à l'API de météo et affiche le résultat dans une tooltip.                |
 | Scénario(s) alternatif(s): | Aucun.                        |
 |                    Statut: | OK                                                                                      |
