@@ -1,4 +1,5 @@
 - [Planning](https://framacalc.org/weather-station_planning.html) (french)
 - [Use cases diagram](https://github.com/danydacosta/la-meteo/wiki/Use-cases-diagram) (french)
 - [Use cases](https://github.com/danydacosta/la-meteo/wiki/Use-cases) (french)
-- [Test protocol ](https://github.com/danydacosta/la-meteo/wiki/Test-protocol) (french)
+- [Test protocol](https://github.com/danydacosta/la-meteo/wiki/Test-protocol) (french)
+- [Methods/functions pseudocode](https://github.com/danydacosta/la-meteo/wiki/Methods-functions-pseudocode)
